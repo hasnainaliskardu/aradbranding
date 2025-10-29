@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Arad Branding",
+  "description": "A modern, multi-page trading and import business website for Arad Branding, showcasing their services and products with advanced Gemini-powered features.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
